@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-linkedin-bg text-linkedin-text font-sans antialiased;
+  }
+}
+
+@layer components {
+  .section-container {
+    @apply max-w-6xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  
+  .section-padding {
+    @apply py-16 md:py-20 lg:py-24;
+  }
+  
+  .card {
+    @apply bg-linkedin-white border border-linkedin-border rounded-lg p-6 shadow-card transition-all duration-200;
+  }
+  
+  .card-hover {
+    @apply hover:shadow-card-hover hover:border-linkedin-primary/30;
+  }
+  
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-6 py-3 bg-linkedin-primary text-linkedin-white font-semibold rounded-lg transition-all duration-200 hover:bg-linkedin-dark hover:shadow-md;
+  }
+  
+  .btn-secondary {
+    @apply inline-flex items-center justify-center px-6 py-3 bg-transparent border border-linkedin-primary text-linkedin-primary font-semibold rounded-lg transition-all duration-200 hover:bg-linkedin-primary/5;
+  }
+  
+  .section-title {
+    @apply text-2xl md:text-3xl font-semibold text-linkedin-text mb-2;
+  }
+  
+  .section-subtitle {
+    @apply text-linkedin-muted mb-8;
+  }
+  
+  .skill-bar {
+    @apply h-2 bg-linkedin-border rounded-full overflow-hidden;
+  }
+  
+  .skill-fill {
+    @apply h-full bg-linkedin-primary rounded-full transition-all duration-500;
+  }
+  
+  .timeline-item {
+    @apply relative pl-8 pb-8 border-l-2 border-linkedin-border;
+  }
+  
+  .timeline-dot {
+    @apply absolute -left-2.5 top-0 w-5 h-5 bg-linkedin-primary rounded-full border-4 border-linkedin-bg;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
